@@ -15,6 +15,11 @@
 - **Solana hardening**: defensive security research for the Solana network. Early work.
 - **Tokenized stock defence**: hardening the weak points of round-the-clock tokenized stock trading. Early work.
 
+## Verified access
+
+- Anthropic Cyber Verification Program: Red Team Access
+- OpenAI Daybreak: Trusted Access for Cyber
+
 ## Stack
 
 Python, JavaScript and TypeScript, C#, FastAPI, React, Docker, Linux, GitHub Actions, Claude Code, Claude API, MCP, llama.cpp.
