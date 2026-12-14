@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="Terminal: who I am, what I have shipped, and what is in the lab.">
+<title>Terminal</title>
+<defs>
+<linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#9fd5ff" stop-opacity="0"/><stop offset=".5" stop-color="#9fd5ff" stop-opacity=".4"/><stop offset="1" stop-color="#9fd5ff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="840" height="300" rx="12"/></clipPath>
+<clipPath id="k0"><rect x="175.2" y="48" height="22" width="0"><animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0466;0.0500;0.0534;0.0568;0.0602;0.0636" values="0;9.4;17.8;26.2;34.6;43.0;51.4"/></rect></clipPath><clipPath id="k1"><rect x="175.2" y="94" height="22" width="0"><animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1475;0.1509;0.1543;0.1577;0.1611;0.1645;0.1680;0.1714;0.1748;0.1782;0.1816;0.1850;0.1884" values="0;9.4;17.8;26.2;34.6;43.0;51.4;59.8;68.2;76.6;85.0;93.4;101.8;110.2"/></rect></clipPath><clipPath id="k2"><rect x="175.2" y="163" height="22" width="0"><animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2836;0.2870;0.2905;0.2939;0.2973;0.3007;0.3041;0.3075;0.3109;0.3143;0.3177" values="0;9.4;17.8;26.2;34.6;43.0;51.4;59.8;68.2;76.6;85.0;93.4"/></rect></clipPath><clipPath id="k3"><rect x="175.2" y="209" height="22" width="0"><animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.4016;0.4050;0.4084;0.4118;0.4152;0.4186;0.4220" values="0;9.4;17.8;26.2;34.6;43.0;51.4;59.8"/></rect></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}
+.bar{font-size:12px;fill:#97a3b3}
+.blink{animation:bl 1.06s steps(1,end) infinite}
+@keyframes bl{0%{opacity:1}50%{opacity:0}100%{opacity:0}}
+@keyframes p0{0%{opacity:0}2.273%{opacity:0}2.277%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes c0{0%{opacity:0}2.273%{opacity:0}2.277%{opacity:1}7.818%{opacity:1}7.823%{opacity:0}100%{opacity:0}}
+@keyframes o0_0{0%{opacity:0}7.818%{opacity:0}8.818%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes p1{0%{opacity:0}12.364%{opacity:0}12.368%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes c1{0%{opacity:0}12.364%{opacity:0}12.368%{opacity:1}20.295%{opacity:1}20.300%{opacity:0}100%{opacity:0}}
+@keyframes o1_0{0%{opacity:0}20.295%{opacity:0}21.295%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes o1_1{0%{opacity:0}20.705%{opacity:0}21.705%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes p2{0%{opacity:0}25.977%{opacity:0}25.982%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes c2{0%{opacity:0}25.977%{opacity:0}25.982%{opacity:1}33.227%{opacity:1}33.232%{opacity:0}100%{opacity:0}}
+@keyframes o2_0{0%{opacity:0}33.227%{opacity:0}34.227%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes p3{0%{opacity:0}37.773%{opacity:0}37.777%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes c3{0%{opacity:0}37.773%{opacity:0}37.777%{opacity:1}43.659%{opacity:1}43.664%{opacity:0}100%{opacity:0}}
+@keyframes o3_0{0%{opacity:0}43.659%{opacity:0}44.659%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes p4{0%{opacity:0}48.205%{opacity:0}48.209%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@keyframes c4{0%{opacity:0}48.205%{opacity:0}48.209%{opacity:1}95.455%{opacity:1}95.459%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="840" height="300" fill="#0a101a"/>
+<rect width="840" height="34" fill="#0f1723"/>
+<rect y="34" width="840" height="1" fill="url(#hair)"/>
+<circle cx="22" cy="17" r="5.5" fill="#ff6a48"/><circle cx="41" cy="17" r="5.5" fill="#ffb074"/><circle cx="60" cy="17" r="5.5" fill="#7fe0c2"/>
+<text class="bar" x="420" y="21" text-anchor="middle">bishop@frontir: ~</text>
+<g style="animation:p0 22s linear infinite" opacity="0"><text y="64" x="24" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">bishop@frontir</tspan><tspan fill="#97a3b3">:</tspan><tspan fill="#9fd5ff">~</tspan><tspan fill="#97a3b3">$ </tspan></text><g clip-path="url(#k0)"><text y="64" x="175.2" fill="#eef3f9" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">whoami</text></g></g><g style="animation:c0 22s linear infinite" opacity="0"><rect class="blink" x="175.2" y="51" width="8" height="16" fill="#9fd5ff"><animate attributeName="x" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0466;0.0500;0.0534;0.0568;0.0602;0.0636" values="175.2;184.6;193.0;201.4;209.8;218.2;226.6"/></rect></g>
+<text style="animation:o0_0 22s linear infinite" opacity="0" y="87" x="24" textLength="50.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#eef3f9">bishop</tspan></text>
+<g style="animation:p1 22s linear infinite" opacity="0"><text y="110" x="24" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">bishop@frontir</tspan><tspan fill="#97a3b3">:</tspan><tspan fill="#9fd5ff">~</tspan><tspan fill="#97a3b3">$ </tspan></text><g clip-path="url(#k1)"><text y="110" x="175.2" fill="#eef3f9" textLength="109.2" lengthAdjust="spacing" xml:space="preserve">cat about.txt</text></g></g><g style="animation:c1 22s linear infinite" opacity="0"><rect class="blink" x="175.2" y="97" width="8" height="16" fill="#9fd5ff"><animate attributeName="x" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1475;0.1509;0.1543;0.1577;0.1611;0.1645;0.1680;0.1714;0.1748;0.1782;0.1816;0.1850;0.1884" values="175.2;184.6;193.0;201.4;209.8;218.2;226.6;235.0;243.4;251.8;260.2;268.6;277.0;285.4"/></rect></g>
+<text style="animation:o1_0 22s linear infinite" opacity="0" y="133" x="24" textLength="604.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#97a3b3">I build Claude and MCP tools that work beside real money and real rules.</tspan></text>
+<text style="animation:o1_1 22s linear infinite" opacity="0" y="156" x="24" textLength="680.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#97a3b3">They check limits first, show their sources, and leave the final call to a human.</tspan></text>
+<g style="animation:p2 22s linear infinite" opacity="0"><text y="179" x="24" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">bishop@frontir</tspan><tspan fill="#97a3b3">:</tspan><tspan fill="#9fd5ff">~</tspan><tspan fill="#97a3b3">$ </tspan></text><g clip-path="url(#k2)"><text y="179" x="175.2" fill="#eef3f9" textLength="92.4" lengthAdjust="spacing" xml:space="preserve">ls shipped/</text></g></g><g style="animation:c2 22s linear infinite" opacity="0"><rect class="blink" x="175.2" y="166" width="8" height="16" fill="#9fd5ff"><animate attributeName="x" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2836;0.2870;0.2905;0.2939;0.2973;0.3007;0.3041;0.3075;0.3109;0.3143;0.3177" values="175.2;184.6;193.0;201.4;209.8;218.2;226.6;235.0;243.4;251.8;260.2;268.6"/></rect></g>
+<text style="animation:o2_0 22s linear infinite" opacity="0" y="202" x="24" textLength="604.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9fd5ff">tailwatch   tradedesk   muninn   common-access-system   bifrost-recorder</tspan></text>
+<g style="animation:p3 22s linear infinite" opacity="0"><text y="225" x="24" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">bishop@frontir</tspan><tspan fill="#97a3b3">:</tspan><tspan fill="#9fd5ff">~</tspan><tspan fill="#97a3b3">$ </tspan></text><g clip-path="url(#k3)"><text y="225" x="175.2" fill="#eef3f9" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">ls lab/</text></g></g><g style="animation:c3 22s linear infinite" opacity="0"><rect class="blink" x="175.2" y="212" width="8" height="16" fill="#9fd5ff"><animate attributeName="x" dur="22s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.4016;0.4050;0.4084;0.4118;0.4152;0.4186;0.4220" values="175.2;184.6;193.0;201.4;209.8;218.2;226.6;235.0"/></rect></g>
+<text style="animation:o3_0 22s linear infinite" opacity="0" y="248" x="24" textLength="529.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">offline-tap-to-pay   solana-hardening   tokenized-stock-defense</tspan></text>
+<g style="animation:p4 22s linear infinite" opacity="0"><text y="271" x="24" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7fe0c2">bishop@frontir</tspan><tspan fill="#97a3b3">:</tspan><tspan fill="#9fd5ff">~</tspan><tspan fill="#97a3b3">$ </tspan></text></g><g style="animation:c4 22s linear infinite" opacity="0"><rect class="blink" x="175.2" y="258" width="8" height="16" fill="#9fd5ff"></rect></g>
+</g>
+<rect x=".5" y=".5" width="839" height="299" rx="12" fill="none" stroke="#9fd5ff" stroke-opacity="0.16"/>
+</svg>
